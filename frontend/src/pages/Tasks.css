@@ -1,0 +1,197 @@
+.tasks-page h1 {
+  margin-bottom: 1rem;
+}
+
+.tasks-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tasks-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.sections-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section-block h2 {
+  font-size: 1rem;
+  color: var(--textMuted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--surface2);
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--surface2);
+  transition: border-color 0.2s;
+}
+
+.task-card.overdue {
+  border-left: 4px solid var(--danger);
+}
+
+.task-card h4 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.task-desc {
+  color: var(--textMuted);
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+}
+
+.task-meta {
+  color: var(--textMuted);
+  font-size: 0.85rem;
+  margin: 0.5rem 0;
+}
+
+.task-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.task-score {
+  margin-left: auto;
+  font-family: var(--fontMono);
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-sm {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--surface2);
+  background: var(--surface2);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.btn-sm:hover {
+  background: var(--textMuted);
+}
+
+.btn-sm.danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.btn-sm.danger:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+.badge-do-now { background: rgba(245, 158, 108, 0.25); color: var(--doNow); }
+.badge-do-soon { background: rgba(251, 191, 36, 0.25); color: var(--doSoon); }
+.badge-can-wait { background: rgba(110, 231, 183, 0.25); color: var(--canWait); }
+.badge-done { background: rgba(110, 231, 183, 0.25); color: var(--canWait); }
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  padding: 1rem;
+}
+
+.modal {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  max-width: 440px;
+  width: 100%;
+  border: 1px solid var(--surface2);
+}
+
+.modal-wide {
+  max-width: 560px;
+}
+
+.modal h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.modal label {
+  display: block;
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+  color: var(--textMuted);
+}
+
+.modal input, .modal select, .modal textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--surface2);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.modal-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.muted {
+  color: var(--textMuted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.split-result {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--surface2);
+}
+
+.split-result h4 {
+  margin-bottom: 0.5rem;
+}
+
+.split-result ul {
+  margin: 0.5rem 0 1rem 0;
+  padding-left: 1.25rem;
+}
+
+.split-result li {
+  margin: 0.25rem 0;
+  color: var(--textMuted);
+  font-size: 0.9rem;
+}

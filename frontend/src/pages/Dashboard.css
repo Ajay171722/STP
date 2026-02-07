@@ -1,0 +1,155 @@
+.dashboard h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.suggestion-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--surface2);
+}
+
+.suggestion-card h2 {
+  font-size: 1rem;
+  color: var(--textMuted);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.suggestion-task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.suggestion-main {
+  flex: 1;
+  min-width: 200px;
+}
+
+.suggestion-main h3 {
+  margin: 0.25rem 0;
+  font-size: 1.25rem;
+}
+
+.suggestion-main .meta {
+  color: var(--textMuted);
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+}
+
+.suggestion-main .desc {
+  margin-top: 0.5rem;
+  color: var(--textMuted);
+  font-size: 0.9rem;
+}
+
+.suggestion-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.empty {
+  color: var(--textMuted);
+}
+
+.sections-preview h2 {
+  font-size: 1rem;
+  color: var(--textMuted);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.section-box {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  border: 1px solid var(--surface2);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.section-box:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.section-box h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.1rem;
+}
+
+.section-box p {
+  color: var(--textMuted);
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.section-box a {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.section-box.do-now { border-left: 4px solid var(--doNow); }
+.section-box.do-soon { border-left: 4px solid var(--doSoon); }
+.section-box.can-wait { border-left: 4px solid var(--canWait); }
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-do-now { background: rgba(245, 158, 108, 0.25); color: var(--doNow); }
+.badge-do-soon { background: rgba(251, 191, 36, 0.25); color: var(--doSoon); }
+.badge-can-wait { background: rgba(110, 231, 183, 0.25); color: var(--canWait); }
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  border: none;
+  font-size: 0.9rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--accentDim);
+}
+
+.btn-secondary {
+  background: var(--surface2);
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  background: var(--textMuted);
+}
+
+.page-loading, .page-error {
+  text-align: center;
+  padding: 2rem;
+  color: var(--textMuted);
+}
+
+.page-error { color: var(--danger); }
